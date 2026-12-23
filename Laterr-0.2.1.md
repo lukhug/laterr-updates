@@ -1,0 +1,1 @@
+- Getting Started, in the Help menu, now explains updates and backups.
