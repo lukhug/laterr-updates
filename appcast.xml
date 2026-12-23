@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Laterr</title>
+        <item>
+            <title>0.2.0</title>
+            <pubDate>Wed, 23 Dec 2026 11:37:36 +0100</pubDate>
+            <sparkle:version>138</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Laterr finds new versions by itself and asks before it installs them.
+- It copies your whole library every day, so you can go back if something goes wrong.
+- In Settings, under Backups, these copies can also go to iCloud Drive or another disk.
+- With several clients, Laterr no longer guesses which one a file belongs to.
+]]></description>
+            <enclosure url="https://lukhug.github.io/laterr-updates/Laterr-0.2.0.zip" length="6645499" type="application/octet-stream" sparkle:edSignature="/K1iELLaxIANjB3CdWF7Kjh13GvLY0+C2352MLYE/Kdg20dxgz+l1b45BHlkc6uYtDB+bc+8mLnQzBHcMR3KBA=="/>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,4 @@
+- Laterr finds new versions by itself and asks before it installs them.
+- It copies your whole library every day, so you can go back if something goes wrong.
+- In Settings, under Backups, these copies can also go to iCloud Drive or another disk.
+- With several clients, Laterr no longer guesses which one a file belongs to.
