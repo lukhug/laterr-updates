@@ -1,0 +1,8 @@
+- Figures from last year’s report no longer slip into a new translation. If one is left, it is marked in orange. Usually Laterr also offers the sentence with the new figures: ⌃4 puts them in.
+- Tabs and line breaks in Word files look after themselves. A missing one no longer stops you from approving.
+- Quotation marks follow your client’s English. For brand names that always stand in quotes, press Suggest from Memory… on the client’s page once and add them.
+- “Required terms” is now called Glossary.
+- “no match” and “1 warning” replace “new” and the small orange triangle. After Approve All Ready, Next to Do takes you to what is left.
+- To Check shows whole sentences, without dragging columns.
+- Importing past translations is easier: old Word files are paired too, and with Pair With… you match two files yourself. A file in the wrong language is stopped before it gets into the memory.
+- Restore a Backup… in Settings takes you back to an earlier day.

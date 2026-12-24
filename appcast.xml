@@ -3,6 +3,23 @@
     <channel>
         <title>Laterr</title>
         <item>
+            <title>0.3.0</title>
+            <pubDate>Thu, 24 Dec 2026 13:10:22 +0100</pubDate>
+            <sparkle:version>233</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Figures from last year’s report no longer slip into a new translation. If one is left, it is marked in orange. Usually Laterr also offers the sentence with the new figures: ⌃4 puts them in.
+- Tabs and line breaks in Word files look after themselves. A missing one no longer stops you from approving.
+- Quotation marks follow your client’s English. For brand names that always stand in quotes, press Suggest from Memory… on the client’s page once and add them.
+- “Required terms” is now called Glossary.
+- “no match” and “1 warning” replace “new” and the small orange triangle. After Approve All Ready, Next to Do takes you to what is left.
+- To Check shows whole sentences, without dragging columns.
+- Importing past translations is easier: old Word files are paired too, and with Pair With… you match two files yourself. A file in the wrong language is stopped before it gets into the memory.
+- Restore a Backup… in Settings takes you back to an earlier day.
+]]></description>
+            <enclosure url="https://lukhug.github.io/laterr-updates/Laterr-0.3.0.zip" length="7290510" type="application/octet-stream" sparkle:edSignature="C0Bis1X0ViJ7M9V4Q5Ocear6sR/8Q6lxQlv7zLIQjP2rnJXnZ1mvX9F6FHqfuyWQeEJpoeTbXIcMX9gDeIJqAA=="/>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Wed, 23 Dec 2026 11:53:05 +0100</pubDate>
             <sparkle:version>140</sparkle:version>
