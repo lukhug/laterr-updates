@@ -1,0 +1,15 @@
+- Negative figures in Workiva files keep their minus sign. Until now it could get lost, also in paragraphs marked Ready. A new warning shows where a minus stands in only one of the two languages, also in reports you have already started. Please open the Workiva projects you have already delivered once, and look for this warning.
+- New page Drafting Models, in the sidebar: which model writes your drafts, how well each one did in our test, what it costs and what it is told. You can choose another one, also DeepL. You do not have to.
+- New drafts come from a newer Claude model. They cost about 40% more: roughly 36 instead of 26 cents for 100 paragraphs.
+- A draft that leaves out a “million” or a “€” beside a locked figure is not used. One bad answer no longer stops the drafting of a whole report.
+- Dates without a year follow the new report: “As at 31 December” becomes “As at 31 March”. The right day in the wrong month is a warning, also in reports you have already started.
+- Last year’s figure is also marked where it is now this year’s comparison. Before you approve a table, Laterr names the old figures of all its cells.
+- Figures in tables keep the right format more often. Where Laterr cannot tell, it marks them for you.
+- More comes from the memory: sentences you had joined into one, headings, and short labels such as “n/a” and “T€”.
+- Links, footnotes and bold words return to their places where Laterr can be sure of them.
+- Please import your final reports once more. This adds the missing headings, labels and places to your memory, and nothing is added twice.
+- To Check in the memory also lists pairs where one side is far too short. They are not used until you decide.
+- Words no longer run together where a tab or line break was, and an apostrophe stays an apostrophe, as in ’90s.
+- Undo takes back your own last step first, also while drafts are still arriving.
+- When you pair two files yourself and Laterr cannot tell which one is German, it asks you.
+- After Restore a Backup…, Claude and DeepL stay off for a client unless Laterr is sure you still allow them. You can switch them on again on the client’s page.
